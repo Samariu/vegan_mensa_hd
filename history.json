@@ -2246,6 +2246,71 @@
      ]
     }
    ]
+  },
+  {
+   "date": "14.12.2026",
+   "weekday": "Montag",
+   "closed": false,
+   "vegan_status": "vegan",
+   "dishes": [
+    {
+     "text": "Blumenkohl Tikka Masala mit Reis, dazu ein Stück Obst (vegan,So)",
+     "vegan_status": "vegan",
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "date": "15.12.2026",
+   "weekday": "Dienstag",
+   "closed": false,
+   "vegan_status": "vegan",
+   "dishes": [
+    {
+     "text": "veganes Schnitzel mit Spätzle und Rahmsoße, dazu ein Salat (vegan,1,3,5,sf,GlWe,So)",
+     "vegan_status": "vegan",
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "date": "16.12.2026",
+   "weekday": "Mittwoch",
+   "closed": false,
+   "vegan_status": "vegan",
+   "dishes": [
+    {
+     "text": "Champignon-Kartoffelpfanne mit Soja, dazu ein Stück Obst (vegan,Se,So,3)",
+     "vegan_status": "vegan",
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "date": "17.12.2026",
+   "weekday": "Donnerstag",
+   "closed": false,
+   "vegan_status": "vegan",
+   "dishes": [
+    {
+     "text": "hausgemachte Pasta mit Kichererbsen und Wurzelgemüse, dazu ein Salat (vegan,GlWe,Se,Sf,3,5)",
+     "vegan_status": "vegan",
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "date": "18.12.2026",
+   "weekday": "Freitag",
+   "closed": false,
+   "vegan_status": "vegan",
+   "dishes": [
+    {
+     "text": "Herbstlicher Gemüseeintopf mit Kartoffeln, dazu ein Stück Obst (vegan,Se,Sf,3,5)",
+     "vegan_status": "vegan",
+     "reasons": []
+    }
+   ]
   }
  ]
 }
