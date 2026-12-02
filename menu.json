@@ -1,568 +1,111 @@
 {
-  "last_updated": "2026-11-30T19:38:06",
+  "last_updated": "2026-12-02T03:20:41",
   "next_fetch_date": "2026-12-18",
   "days": [
     {
       "date": "30.11.2026",
       "weekday": "Montag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "Süßkartoffelcurry mit Kichererbsen, Ananas und Quinoa (vegan,3)",
-          "text_en": "Sweet potato curry with chickpeas, pineapple, quinoa and rice, plus a piece of fruit (vegan,3)",
-          "price_studi": "2.90",
-          "allergens": "vegan,3",
-          "codes": [
-            {
-              "code": "3",
-              "label": "Antioxidationsmittel"
-            }
-          ],
-          "vegan_status": "vegan",
-          "reasons": []
-        }
-      ],
-      "vegan_status": "vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     },
     {
       "date": "01.12.2026",
       "weekday": "Dienstag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "vegane Currywurst mit Ofenkartoffeln, dazu ein Salat (1,3,5,8,21,Se,Sn,Sf)",
-          "text_en": "vegan sausage in curry sauce with baked potatoes (1,3,8,21,Se,Sn)\nwhite cabbage salad (3,5,Sf)",
-          "price_studi": "2.90",
-          "allergens": "1,3,5,8,21,Se,Sn,Sf",
-          "codes": [
-            {
-              "code": "1",
-              "label": "Farbstoff"
-            },
-            {
-              "code": "3",
-              "label": "Antioxidationsmittel"
-            },
-            {
-              "code": "5",
-              "label": "geschwefelt"
-            },
-            {
-              "code": "8",
-              "label": "Süßungsmittel"
-            },
-            {
-              "code": "21",
-              "label": "Coffein"
-            },
-            {
-              "code": "Se",
-              "label": "Sellerie"
-            },
-            {
-              "code": "Sn",
-              "label": "Senf"
-            },
-            {
-              "code": "Sf",
-              "label": "Sulfite"
-            }
-          ],
-          "vegan_status": "vegan",
-          "reasons": []
-        }
-      ],
-      "vegan_status": "vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     },
     {
       "date": "02.12.2026",
       "weekday": "Mittwoch",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "hausgemachte Pasta mit Linsenbolognese und Hartkäse, dazu ein Stück Obst (GlWe,ML,Se)",
-          "text_en": "Pasta with lentil bolognese + hard cheese, plus a piece of fruit (GlWe,ML,Se)",
-          "price_studi": "2.90",
-          "allergens": "GlWe,ML,Se",
-          "codes": [
-            {
-              "code": "GlWe",
-              "label": "Weizen"
-            },
-            {
-              "code": "ML",
-              "label": "Milch"
-            },
-            {
-              "code": "Se",
-              "label": "Sellerie"
-            }
-          ],
-          "vegan_status": "not_vegan",
-          "reasons": [
-            "Milch"
-          ]
-        }
-      ],
-      "vegan_status": "not_vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     },
     {
       "date": "03.12.2026",
       "weekday": "Donnerstag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "Semmelknödel mit Pilzrahmsoße und Kräutern, dazu ein Salat (Ei,GlWe,ML,Sf,1,3,5)",
-          "text_en": "Bread dumplings with mushrooms in cream, plus a salad (Ei,GlWe,ML,Sf,1,3,5)",
-          "price_studi": "2.90",
-          "allergens": "Ei,GlWe,ML,Sf,1,3,5",
-          "codes": [
-            {
-              "code": "Ei",
-              "label": "Ei"
-            },
-            {
-              "code": "GlWe",
-              "label": "Weizen"
-            },
-            {
-              "code": "ML",
-              "label": "Milch"
-            },
-            {
-              "code": "Sf",
-              "label": "Sulfite"
-            },
-            {
-              "code": "1",
-              "label": "Farbstoff"
-            },
-            {
-              "code": "3",
-              "label": "Antioxidationsmittel"
-            },
-            {
-              "code": "5",
-              "label": "geschwefelt"
-            }
-          ],
-          "vegan_status": "not_vegan",
-          "reasons": [
-            "Ei",
-            "Milch"
-          ]
-        }
-      ],
-      "vegan_status": "not_vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     },
     {
       "date": "04.12.2026",
       "weekday": "Freitag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "Schupfnudel-Sauerkrautpfanne mit Kräuterdip, dazu ein Stück Obst (3,5,26,GlWe,Ei,ML,Se,Sf)",
-          "text_en": "Schupfnudel-sauerkraut pan with herb sour cream, plus a piece of fruit (3,5,26,GlWe,Ei,ML,Se,Sf)",
-          "price_studi": "2.90",
-          "allergens": "3,5,26,GlWe,Ei,ML,Se,Sf",
-          "codes": [
-            {
-              "code": "3",
-              "label": "Antioxidationsmittel"
-            },
-            {
-              "code": "5",
-              "label": "geschwefelt"
-            },
-            {
-              "code": "26",
-              "label": "Nitritpökelsalz"
-            },
-            {
-              "code": "GlWe",
-              "label": "Weizen"
-            },
-            {
-              "code": "Ei",
-              "label": "Ei"
-            },
-            {
-              "code": "ML",
-              "label": "Milch"
-            },
-            {
-              "code": "Se",
-              "label": "Sellerie"
-            },
-            {
-              "code": "Sf",
-              "label": "Sulfite"
-            }
-          ],
-          "vegan_status": "not_vegan",
-          "reasons": [
-            "Ei",
-            "Milch"
-          ]
-        }
-      ],
-      "vegan_status": "not_vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     },
     {
       "date": "07.12.2026",
       "weekday": "Montag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "Chili sin Carne mit Ofenkartoffel und Dip, dazu ein Stück Obst (vegan,GlHa,So)",
-          "text_en": "Baked potato, chili sin carne and vegan dip, plus a piece of fruit (vegan,GlHa,So)",
-          "price_studi": "2.90",
-          "allergens": "vegan,GlHa,So",
-          "codes": [
-            {
-              "code": "GlHa",
-              "label": "Hafer"
-            },
-            {
-              "code": "So",
-              "label": "Soja"
-            }
-          ],
-          "vegan_status": "vegan",
-          "reasons": []
-        }
-      ],
-      "vegan_status": "vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     },
     {
       "date": "08.12.2026",
       "weekday": "Dienstag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "Brew Bites nach Stroganoff-Art mit Reis, dazu ein Salat (vegan,GlGe,Se,Sf,Sn,3,5,8)",
-          "text_en": "Brew Bites shredded Stroganoff with rice, plus a salad (vegan,3,8,GlGe,Se,Sn)",
-          "price_studi": "2.90",
-          "allergens": "vegan,GlGe,Se,Sf,Sn,3,5,8",
-          "codes": [
-            {
-              "code": "GlGe",
-              "label": "Gerste"
-            },
-            {
-              "code": "Se",
-              "label": "Sellerie"
-            },
-            {
-              "code": "Sf",
-              "label": "Sulfite"
-            },
-            {
-              "code": "Sn",
-              "label": "Senf"
-            },
-            {
-              "code": "3",
-              "label": "Antioxidationsmittel"
-            },
-            {
-              "code": "5",
-              "label": "geschwefelt"
-            },
-            {
-              "code": "8",
-              "label": "Süßungsmittel"
-            }
-          ],
-          "vegan_status": "vegan",
-          "reasons": []
-        }
-      ],
-      "vegan_status": "vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     },
     {
       "date": "09.12.2026",
       "weekday": "Mittwoch",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "haugemachte Gnocchi-Wirsingpfanne mit Wurzelgemüse und Soja, dazu ein Stück Obst(vegan,GlWe,NuWa,Se,So,3,5)",
-          "text_en": "Gnocchi pan with mushrooms, savoy cabbage and soy, plus a salad (vegan,GlWe,NuWa,Se,So,3,5)",
-          "price_studi": "2.90",
-          "allergens": "vegan,GlWe,NuWa,Se,So,3,5",
-          "codes": [
-            {
-              "code": "GlWe",
-              "label": "Weizen"
-            },
-            {
-              "code": "NuWa",
-              "label": "Walnüsse"
-            },
-            {
-              "code": "Se",
-              "label": "Sellerie"
-            },
-            {
-              "code": "So",
-              "label": "Soja"
-            },
-            {
-              "code": "3",
-              "label": "Antioxidationsmittel"
-            },
-            {
-              "code": "5",
-              "label": "geschwefelt"
-            }
-          ],
-          "vegan_status": "vegan",
-          "reasons": []
-        }
-      ],
-      "vegan_status": "vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     },
     {
       "date": "10.12.2026",
       "weekday": "Donnerstag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "Mac + Cheese, dazu ein Salat \n(GlWe,ML,Sf,So,1,3,5,9)",
-          "text_en": "Mac + Cheese with fried onions, plus a salad (GlWe,ML,Sf,So,1,3,5,9)",
-          "price_studi": "2.90",
-          "allergens": "GlWe,ML,Sf,So,1,3,5,9",
-          "codes": [
-            {
-              "code": "GlWe",
-              "label": "Weizen"
-            },
-            {
-              "code": "ML",
-              "label": "Milch"
-            },
-            {
-              "code": "Sf",
-              "label": "Sulfite"
-            },
-            {
-              "code": "So",
-              "label": "Soja"
-            },
-            {
-              "code": "1",
-              "label": "Farbstoff"
-            },
-            {
-              "code": "3",
-              "label": "Antioxidationsmittel"
-            },
-            {
-              "code": "5",
-              "label": "geschwefelt"
-            },
-            {
-              "code": "9",
-              "label": "Phosphat"
-            }
-          ],
-          "vegan_status": "not_vegan",
-          "reasons": [
-            "Milch"
-          ]
-        }
-      ],
-      "vegan_status": "not_vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     },
     {
       "date": "11.12.2026",
       "weekday": "Freitag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "Ofenkürbis, karamelisierten Zwiebeln, Drillinge und Dip, dazu ein Stück Obst (ML)",
-          "text_en": "Baked pumpkin with caramelized onions, triple potatoes, shepherd's cheese and dip, plus a piece of f (ML)",
-          "price_studi": "2.90",
-          "allergens": "ML",
-          "codes": [
-            {
-              "code": "ML",
-              "label": "Milch"
-            }
-          ],
-          "vegan_status": "not_vegan",
-          "reasons": [
-            "Milch"
-          ]
-        }
-      ],
-      "vegan_status": "not_vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     },
     {
       "date": "14.12.2026",
       "weekday": "Montag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "Blumenkohl Tikka Masala mit Reis, dazu ein Stück Obst (vegan,So)",
-          "text_en": "Cauliflower Tikka Masala with rice, plus a piece of fruit (vegan,So)",
-          "price_studi": "2.90",
-          "allergens": "vegan,So",
-          "codes": [
-            {
-              "code": "So",
-              "label": "Soja"
-            }
-          ],
-          "vegan_status": "vegan",
-          "reasons": []
-        }
-      ],
-      "vegan_status": "vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     },
     {
       "date": "15.12.2026",
       "weekday": "Dienstag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "veganes Schnitzel mit Spätzle und Rahmsoße, dazu ein Salat (vegan,1,3,5,sf,GlWe,So)",
-          "text_en": "Vegan schnitzel with Spätzle and cream sauce, plus a salad (vegan,1,3,5,sf,GlWe,So)",
-          "price_studi": "2.90",
-          "allergens": "vegan,1,3,5,Sf,GlWe,So",
-          "codes": [
-            {
-              "code": "1",
-              "label": "Farbstoff"
-            },
-            {
-              "code": "3",
-              "label": "Antioxidationsmittel"
-            },
-            {
-              "code": "5",
-              "label": "geschwefelt"
-            },
-            {
-              "code": "Sf",
-              "label": "Sulfite"
-            },
-            {
-              "code": "GlWe",
-              "label": "Weizen"
-            },
-            {
-              "code": "So",
-              "label": "Soja"
-            }
-          ],
-          "vegan_status": "vegan",
-          "reasons": []
-        }
-      ],
-      "vegan_status": "vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     },
     {
       "date": "16.12.2026",
       "weekday": "Mittwoch",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "Champignon-Kartoffelpfanne mit Soja, dazu ein Stück Obst (vegan,Se,So,3)",
-          "text_en": "Mushroom-potato pan with soy, plus a piece of fruit (vegan,Se,So,3)",
-          "price_studi": "2.90",
-          "allergens": "vegan,Se,So,3",
-          "codes": [
-            {
-              "code": "Se",
-              "label": "Sellerie"
-            },
-            {
-              "code": "So",
-              "label": "Soja"
-            },
-            {
-              "code": "3",
-              "label": "Antioxidationsmittel"
-            }
-          ],
-          "vegan_status": "vegan",
-          "reasons": []
-        }
-      ],
-      "vegan_status": "vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     },
     {
       "date": "17.12.2026",
       "weekday": "Donnerstag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "hausgemachte Pasta mit Kichererbsen und Wurzelgemüse, dazu ein Salat (vegan,GlWe,Se,Sf,3,5)",
-          "text_en": "Homemade pasta with chickpeas and root vegetables, plus a salad (vegan,GlWe,Se,Sf,3,5)",
-          "price_studi": "2.90",
-          "allergens": "vegan,GlWe,Se,Sf,3,5",
-          "codes": [
-            {
-              "code": "GlWe",
-              "label": "Weizen"
-            },
-            {
-              "code": "Se",
-              "label": "Sellerie"
-            },
-            {
-              "code": "Sf",
-              "label": "Sulfite"
-            },
-            {
-              "code": "3",
-              "label": "Antioxidationsmittel"
-            },
-            {
-              "code": "5",
-              "label": "geschwefelt"
-            }
-          ],
-          "vegan_status": "vegan",
-          "reasons": []
-        }
-      ],
-      "vegan_status": "vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     },
     {
       "date": "18.12.2026",
       "weekday": "Freitag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "Herbstlicher Gemüseeintopf mit Kartoffeln, dazu ein Stück Obst (vegan,Se,Sf,3,5)",
-          "text_en": "Autumnal vegetable stew with potatoes, plus a piece of fruit (vegan,Se,Sf,3,5)",
-          "price_studi": "2.90",
-          "allergens": "vegan,Se,Sf,3,5",
-          "codes": [
-            {
-              "code": "Se",
-              "label": "Sellerie"
-            },
-            {
-              "code": "Sf",
-              "label": "Sulfite"
-            },
-            {
-              "code": "3",
-              "label": "Antioxidationsmittel"
-            },
-            {
-              "code": "5",
-              "label": "geschwefelt"
-            }
-          ],
-          "vegan_status": "vegan",
-          "reasons": []
-        }
-      ],
-      "vegan_status": "vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     }
   ]
 }
