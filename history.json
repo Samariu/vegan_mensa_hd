@@ -2311,6 +2311,41 @@
      "reasons": []
     }
    ]
+  },
+  {
+   "date": "21.12.2026",
+   "weekday": "Montag",
+   "closed": true,
+   "vegan_status": "closed",
+   "dishes": []
+  },
+  {
+   "date": "22.12.2026",
+   "weekday": "Dienstag",
+   "closed": true,
+   "vegan_status": "closed",
+   "dishes": []
+  },
+  {
+   "date": "23.12.2026",
+   "weekday": "Mittwoch",
+   "closed": true,
+   "vegan_status": "closed",
+   "dishes": []
+  },
+  {
+   "date": "24.12.2026",
+   "weekday": "Donnerstag",
+   "closed": true,
+   "vegan_status": "closed",
+   "dishes": []
+  },
+  {
+   "date": "25.12.2026",
+   "weekday": "Freitag",
+   "closed": true,
+   "vegan_status": "closed",
+   "dishes": []
   }
  ]
 }
