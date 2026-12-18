@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T13:38:52",
+  "last_updated": "2026-12-18T13:12:25",
   "next_fetch_date": "2027-01-01",
   "days": [
     {
@@ -137,36 +137,9 @@
     {
       "date": "18.12.2026",
       "weekday": "Freitag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "Herbstlicher Gemüseeintopf mit Kartoffeln, dazu ein Stück Obst (vegan,Se,Sf,3,5)",
-          "text_en": "Autumnal vegetable stew with potatoes, plus a piece of fruit (vegan,Se,Sf,3,5)",
-          "price_studi": "2.90",
-          "allergens": "vegan,Se,Sf,3,5",
-          "codes": [
-            {
-              "code": "Se",
-              "label": "Sellerie"
-            },
-            {
-              "code": "Sf",
-              "label": "Sulfite"
-            },
-            {
-              "code": "3",
-              "label": "Antioxidationsmittel"
-            },
-            {
-              "code": "5",
-              "label": "geschwefelt"
-            }
-          ],
-          "vegan_status": "vegan",
-          "reasons": []
-        }
-      ],
-      "vegan_status": "vegan"
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
     },
     {
       "date": "21.12.2026",

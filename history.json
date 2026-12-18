@@ -2302,15 +2302,9 @@
   {
    "date": "18.12.2026",
    "weekday": "Freitag",
-   "closed": false,
-   "vegan_status": "vegan",
-   "dishes": [
-    {
-     "text": "Herbstlicher Gemüseeintopf mit Kartoffeln, dazu ein Stück Obst (vegan,Se,Sf,3,5)",
-     "vegan_status": "vegan",
-     "reasons": []
-    }
-   ]
+   "closed": true,
+   "vegan_status": "closed",
+   "dishes": []
   },
   {
    "date": "21.12.2026",
