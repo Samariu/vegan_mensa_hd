@@ -1,146 +1,7 @@
 {
-  "last_updated": "2026-12-20T12:45:27",
-  "next_fetch_date": "2027-01-01",
+  "last_updated": "2026-12-21T15:57:50",
+  "next_fetch_date": "2027-01-08",
   "days": [
-    {
-      "date": "14.12.2026",
-      "weekday": "Montag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "Blumenkohl Tikka Masala mit Reis, dazu ein Stück Obst (vegan,So)",
-          "text_en": "Cauliflower Tikka Masala with rice, plus a piece of fruit (vegan,So)",
-          "price_studi": "2.90",
-          "allergens": "vegan,So",
-          "codes": [
-            {
-              "code": "So",
-              "label": "Soja"
-            }
-          ],
-          "vegan_status": "vegan",
-          "reasons": []
-        }
-      ],
-      "vegan_status": "vegan"
-    },
-    {
-      "date": "15.12.2026",
-      "weekday": "Dienstag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "veganes Schnitzel mit Spätzle und Rahmsoße, dazu ein Salat (vegan,1,3,5,sf,GlWe,So)",
-          "text_en": "Vegan schnitzel with Spätzle and cream sauce, plus a salad (vegan,1,3,5,sf,GlWe,So)",
-          "price_studi": "2.90",
-          "allergens": "vegan,1,3,5,Sf,GlWe,So",
-          "codes": [
-            {
-              "code": "1",
-              "label": "Farbstoff"
-            },
-            {
-              "code": "3",
-              "label": "Antioxidationsmittel"
-            },
-            {
-              "code": "5",
-              "label": "geschwefelt"
-            },
-            {
-              "code": "Sf",
-              "label": "Sulfite"
-            },
-            {
-              "code": "GlWe",
-              "label": "Weizen"
-            },
-            {
-              "code": "So",
-              "label": "Soja"
-            }
-          ],
-          "vegan_status": "vegan",
-          "reasons": []
-        }
-      ],
-      "vegan_status": "vegan"
-    },
-    {
-      "date": "16.12.2026",
-      "weekday": "Mittwoch",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "Champignon-Kartoffelpfanne mit Soja, dazu ein Stück Obst (vegan,Se,So,3)",
-          "text_en": "Mushroom-potato pan with soy, plus a piece of fruit (vegan,Se,So,3)",
-          "price_studi": "2.90",
-          "allergens": "vegan,Se,So,3",
-          "codes": [
-            {
-              "code": "Se",
-              "label": "Sellerie"
-            },
-            {
-              "code": "So",
-              "label": "Soja"
-            },
-            {
-              "code": "3",
-              "label": "Antioxidationsmittel"
-            }
-          ],
-          "vegan_status": "vegan",
-          "reasons": []
-        }
-      ],
-      "vegan_status": "vegan"
-    },
-    {
-      "date": "17.12.2026",
-      "weekday": "Donnerstag",
-      "closed": false,
-      "dishes": [
-        {
-          "text": "hausgemachte Pasta mit Kichererbsen und Wurzelgemüse, dazu ein Salat (vegan,GlWe,Se,Sf,3,5)",
-          "text_en": "Homemade pasta with chickpeas and root vegetables, plus a salad (vegan,GlWe,Se,Sf,3,5)",
-          "price_studi": "2.90",
-          "allergens": "vegan,GlWe,Se,Sf,3,5",
-          "codes": [
-            {
-              "code": "GlWe",
-              "label": "Weizen"
-            },
-            {
-              "code": "Se",
-              "label": "Sellerie"
-            },
-            {
-              "code": "Sf",
-              "label": "Sulfite"
-            },
-            {
-              "code": "3",
-              "label": "Antioxidationsmittel"
-            },
-            {
-              "code": "5",
-              "label": "geschwefelt"
-            }
-          ],
-          "vegan_status": "vegan",
-          "reasons": []
-        }
-      ],
-      "vegan_status": "vegan"
-    },
-    {
-      "date": "18.12.2026",
-      "weekday": "Freitag",
-      "closed": true,
-      "dishes": [],
-      "vegan_status": "closed"
-    },
     {
       "date": "21.12.2026",
       "weekday": "Montag",
@@ -206,6 +67,41 @@
     },
     {
       "date": "01.01.2027",
+      "weekday": "Freitag",
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
+    },
+    {
+      "date": "04.01.2027",
+      "weekday": "Montag",
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
+    },
+    {
+      "date": "05.01.2027",
+      "weekday": "Dienstag",
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
+    },
+    {
+      "date": "06.01.2027",
+      "weekday": "Mittwoch",
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
+    },
+    {
+      "date": "07.01.2027",
+      "weekday": "Donnerstag",
+      "closed": true,
+      "dishes": [],
+      "vegan_status": "closed"
+    },
+    {
+      "date": "08.01.2027",
       "weekday": "Freitag",
       "closed": true,
       "dishes": [],
