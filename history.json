@@ -2410,6 +2410,73 @@
    "closed": true,
    "vegan_status": "closed",
    "dishes": []
+  },
+  {
+   "date": "11.01.2027",
+   "weekday": "Montag",
+   "closed": false,
+   "vegan_status": "vegan",
+   "dishes": [
+    {
+     "text": "Kichererbsencurry mit Spinat dazu Reis und ein Stück Obst (vegan)",
+     "vegan_status": "vegan",
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "date": "12.01.2027",
+   "weekday": "Dienstag",
+   "closed": false,
+   "vegan_status": "vegan",
+   "dishes": [
+    {
+     "text": "Kartoffelpfanne mit Bohnen und Gemüse dazu Kräuterdip und ein Salat (vegan,Sf,Sn,So,3,5)",
+     "vegan_status": "vegan",
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "date": "13.01.2027",
+   "weekday": "Mittwoch",
+   "closed": false,
+   "vegan_status": "not_vegan",
+   "dishes": [
+    {
+     "text": "überbackener Pastaauflauf mit Pilzen + karamelisierten Zwiebeln, dazu ein Stück Obst (vegan,GlWe,Se,So,1,3)",
+     "vegan_status": "not_vegan",
+     "reasons": [
+      "Milch"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "14.01.2027",
+   "weekday": "Donnerstag",
+   "closed": false,
+   "vegan_status": "vegan",
+   "dishes": [
+    {
+     "text": "afrikanischer Erdnusseintopf mit Kartoffeln, dazu ein Stück Obst\n(vegan,Er,Se,So,3)",
+     "vegan_status": "vegan",
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "date": "15.01.2027",
+   "weekday": "Freitag",
+   "closed": false,
+   "vegan_status": "vegan",
+   "dishes": [
+    {
+     "text": "Erbseneintopf mit Brötchen, dazu ein Stück Obst (vegan,3,GlWe,GlGe,Se)",
+     "vegan_status": "vegan",
+     "reasons": []
+    }
+   ]
   }
  ]
 }
